@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run Hotel Booking (Main)",
+      "request": "launch",
+      "mainClass": "Main",
+      "classPaths": [".", "mysql-connector-j-26.10.0.jar"],
+      "console": "integratedTerminal"
+    }
+  ]
+}
